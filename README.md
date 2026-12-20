@@ -1,6 +1,4 @@
 <div align="center">
-  <img src="./icon.webp" alt="UwU Studios logo" width="120" />
-
   <h1>UwU Visual Robux Sender</h1>
 
   <p>A client-side Roblox interface simulation built with JavaScript.</p>
